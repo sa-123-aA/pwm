@@ -1,0 +1,154 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd "/home/spike/esp/eth_pwm_control _active/build/bootloader/esp-idf/esptool_py" && /home/spike/.espressif/python_env/idf5.2_py3.12_env/bin/python /home/spike/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/spike/esp/eth_pwm_control\ _active/build/bootloader/bootloader.bin
+Bootloader binary size 0x6850 bytes. 0x7b0 bytes (7%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj 
+/home/spike/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc -DESP_MDNS_VERSION_NUMBER=\"1.9.0\" -DESP_PLATFORM -DIDF_VER=\"v5.2\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -DUNITY_INCLUDE_CONFIG_H -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I"/home/spike/esp/eth_pwm_control _active/build/config" -I"/home/spike/esp/eth_pwm_control _active/main" -I/home/spike/esp/esp-idf/components/newlib/platform_include -I/home/spike/esp/esp-idf/components/freertos/config/include -I/home/spike/esp/esp-idf/components/freertos/config/include/freertos -I/home/spike/esp/esp-idf/components/freertos/config/xtensa/include -I/home/spike/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/spike/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/spike/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/spike/esp/esp-idf/components/freertos/esp_additions/include -I/home/spike/esp/esp-idf/components/esp_hw_support/include -I/home/spike/esp/esp-idf/components/esp_hw_support/include/soc -I/home/spike/esp/esp-idf/components/esp_hw_support/include/soc/esp32 -I/home/spike/esp/esp-idf/components/esp_hw_support/port/esp32/. -I/home/spike/esp/esp-idf/components/heap/include -I/home/spike/esp/esp-idf/components/log/include -I/home/spike/esp/esp-idf/components/soc/include -I/home/spike/esp/esp-idf/components/soc/esp32 -I/home/spike/esp/esp-idf/components/soc/esp32/include -I/home/spike/esp/esp-idf/components/hal/platform_port/include -I/home/spike/esp/esp-idf/components/hal/esp32/include -I/home/spike/esp/esp-idf/components/hal/include -I/home/spike/esp/esp-idf/components/esp_rom/include -I/home/spike/esp/esp-idf/components/esp_rom/include/esp32 -I/home/spike/esp/esp-idf/components/esp_rom/esp32 -I/home/spike/esp/esp-idf/components/esp_common/include -I/home/spike/esp/esp-idf/components/esp_system/include -I/home/spike/esp/esp-idf/components/esp_system/port/soc -I/home/spike/esp/esp-idf/components/esp_system/port/include/private -I/home/spike/esp/esp-idf/components/xtensa/esp32/include -I/home/spike/esp/esp-idf/components/xtensa/include -I/home/spike/esp/esp-idf/components/xtensa/deprecated_include -I/home/spike/esp/esp-idf/components/lwip/include -I/home/spike/esp/esp-idf/components/lwip/include/apps -I/home/spike/esp/esp-idf/components/lwip/include/apps/sntp -I/home/spike/esp/esp-idf/components/lwip/lwip/src/include -I/home/spike/esp/esp-idf/components/lwip/port/include -I/home/spike/esp/esp-idf/components/lwip/port/freertos/include -I/home/spike/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/spike/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/spike/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I"/home/spike/esp/eth_pwm_control _active/managed_components/espressif__mdns/include" -I/home/spike/esp/esp-idf/components/console -I/home/spike/esp/esp-idf/components/vfs/include -I/home/spike/esp/esp-idf/components/esp_netif/include -I/home/spike/esp/esp-idf/components/esp_event/include -I/home/spike/esp/esp-idf/examples/common_components/protocol_examples_common/include -I/home/spike/esp/esp-idf/components/esp_ringbuf/include -I/home/spike/esp/esp-idf/components/efuse/include -I/home/spike/esp/esp-idf/components/efuse/esp32/include -I/home/spike/esp/esp-idf/components/esp_mm/include -I/home/spike/esp/esp-idf/components/driver/include -I/home/spike/esp/esp-idf/components/driver/deprecated -I/home/spike/esp/esp-idf/components/driver/analog_comparator/include -I/home/spike/esp/esp-idf/components/driver/dac/include -I/home/spike/esp/esp-idf/components/driver/gpio/include -I/home/spike/esp/esp-idf/components/driver/gptimer/include -I/home/spike/esp/esp-idf/components/driver/i2c/include -I/home/spike/esp/esp-idf/components/driver/i2s/include -I/home/spike/esp/esp-idf/components/driver/ledc/include -I/home/spike/esp/esp-idf/components/driver/mcpwm/include -I/home/spike/esp/esp-idf/components/driver/parlio/include -I/home/spike/esp/esp-idf/components/driver/pcnt/include -I/home/spike/esp/esp-idf/components/driver/rmt/include -I/home/spike/esp/esp-idf/components/driver/sdio_slave/include -I/home/spike/esp/esp-idf/components/driver/sdmmc/include -I/home/spike/esp/esp-idf/components/driver/sigma_delta/include -I/home/spike/esp/esp-idf/components/driver/spi/include -I/home/spike/esp/esp-idf/components/driver/temperature_sensor/include -I/home/spike/esp/esp-idf/components/driver/touch_sensor/include -I/home/spike/esp/esp-idf/components/driver/twai/include -I/home/spike/esp/esp-idf/components/driver/uart/include -I/home/spike/esp/esp-idf/components/driver/usb_serial_jtag/include -I/home/spike/esp/esp-idf/components/driver/touch_sensor/esp32/include -I/home/spike/esp/esp-idf/components/esp_pm/include -I/home/spike/esp/esp-idf/components/mbedtls/port/include -I/home/spike/esp/esp-idf/components/mbedtls/mbedtls/include -I/home/spike/esp/esp-idf/components/mbedtls/mbedtls/library -I/home/spike/esp/esp-idf/components/mbedtls/esp_crt_bundle/include -I/home/spike/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/everest/include -I/home/spike/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m -I/home/spike/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m -I/home/spike/esp/esp-idf/components/esp_bootloader_format/include -I/home/spike/esp/esp-idf/components/esp_app_format/include -I/home/spike/esp/esp-idf/components/bootloader_support/include -I/home/spike/esp/esp-idf/components/bootloader_support/bootloader_flash/include -I/home/spike/esp/esp-idf/components/esp_partition/include -I/home/spike/esp/esp-idf/components/app_update/include -I/home/spike/esp/esp-idf/components/spi_flash/include -I/home/spike/esp/esp-idf/components/pthread/include -I/home/spike/esp/esp-idf/components/esp_timer/include -I/home/spike/esp/esp-idf/components/app_trace/include -I/home/spike/esp/esp-idf/components/nvs_flash/include -I/home/spike/esp/esp-idf/components/esp_phy/include -I/home/spike/esp/esp-idf/components/esp_phy/esp32/include -I/home/spike/esp/esp-idf/components/wpa_supplicant/include -I/home/spike/esp/esp-idf/components/wpa_supplicant/port/include -I/home/spike/esp/esp-idf/components/wpa_supplicant/esp_supplicant/include -I/home/spike/esp/esp-idf/components/esp_coex/include -I/home/spike/esp/esp-idf/components/esp_wifi/include -I/home/spike/esp/esp-idf/components/esp_wifi/wifi_apps/include -I/home/spike/esp/esp-idf/components/unity/include -I/home/spike/esp/esp-idf/components/unity/unity/src -I/home/spike/esp/esp-idf/components/cmock/CMock/src -I/home/spike/esp/esp-idf/components/http_parser -I/home/spike/esp/esp-idf/components/esp-tls -I/home/spike/esp/esp-idf/components/esp-tls/esp-tls-crypto -I/home/spike/esp/esp-idf/components/esp_adc/include -I/home/spike/esp/esp-idf/components/esp_adc/interface -I/home/spike/esp/esp-idf/components/esp_adc/esp32/include -I/home/spike/esp/esp-idf/components/esp_adc/deprecated/include -I/home/spike/esp/esp-idf/components/esp_eth/include -I/home/spike/esp/esp-idf/components/esp_gdbstub/include -I/home/spike/esp/esp-idf/components/esp_hid/include -I/home/spike/esp/esp-idf/components/tcp_transport/include -I/home/spike/esp/esp-idf/components/esp_http_client/include -I/home/spike/esp/esp-idf/components/esp_http_server/include -I/home/spike/esp/esp-idf/components/esp_https_ota/include -I/home/spike/esp/esp-idf/components/esp_psram/include -I/home/spike/esp/esp-idf/components/esp_lcd/include -I/home/spike/esp/esp-idf/components/esp_lcd/interface -I/home/spike/esp/esp-idf/components/protobuf-c/protobuf-c -I/home/spike/esp/esp-idf/components/protocomm/include/common -I/home/spike/esp/esp-idf/components/protocomm/include/security -I/home/spike/esp/esp-idf/components/protocomm/include/transports -I/home/spike/esp/esp-idf/components/protocomm/include/crypto/srp6a -I/home/spike/esp/esp-idf/components/esp_local_ctrl/include -I/home/spike/esp/esp-idf/components/espcoredump/include -I/home/spike/esp/esp-idf/components/espcoredump/include/port/xtensa -I/home/spike/esp/esp-idf/components/wear_levelling/include -I/home/spike/esp/esp-idf/components/sdmmc/include -I/home/spike/esp/esp-idf/components/fatfs/diskio -I/home/spike/esp/esp-idf/components/fatfs/src -I/home/spike/esp/esp-idf/components/fatfs/vfs -I/home/spike/esp/esp-idf/components/idf_test/include -I/home/spike/esp/esp-idf/components/idf_test/include/esp32 -I/home/spike/esp/esp-idf/components/ieee802154/include -I/home/spike/esp/esp-idf/components/json/cJSON -I/home/spike/esp/esp-idf/components/mqtt/esp-mqtt/include -I/home/spike/esp/esp-idf/components/nvs_sec_provider/include -I/home/spike/esp/esp-idf/components/perfmon/include -I/home/spike/esp/esp-idf/components/spiffs/include -I/home/spike/esp/esp-idf/components/wifi_provisioning/include -mlongcalls -Wno-frame-address  -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap "-fmacro-prefix-map=/home/spike/esp/eth_pwm_control _active=." -fmacro-prefix-map=/home/spike/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj -c '/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c'
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c: In function 'control_handler':
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:206:46: warning: variable 'did_pulse' set but not used [-Wunused-but-set-variable]
+  206 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |                                              ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:206:29: warning: variable 'did_pwm' set but not used [-Wunused-but-set-variable]
+  206 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |                             ^~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:206:10: warning: variable 'did_angle' set but not used [-Wunused-but-set-variable]
+  206 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |          ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c: At top level:
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:461:1: error: stray '`' in program
+  461 | ```// filepath: /home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c
+      | ^
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:461:2: error: stray '`' in program
+  461 | ```// filepath: /home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c
+      |  ^
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:461:3: error: stray '`' in program
+  461 | ```// filepath: /home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c
+      |   ^
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:487:20: error: redefinition of 'TAG'
+  487 | static const char *TAG = "rest_server";
+      |                    ^~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:26:20: note: previous definition of 'TAG' with type 'const char *'
+   26 | static const char *TAG = "rest_server";
+      |                    ^~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:488:26: error: redefinition of 's_status_mutex'
+  488 | static SemaphoreHandle_t s_status_mutex = NULL;
+      |                          ^~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:27:26: note: previous definition of 's_status_mutex' with type 'SemaphoreHandle_t' {aka 'struct QueueDefinition *'}
+   27 | static SemaphoreHandle_t s_status_mutex = NULL;
+      |                          ^~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:497:3: error: conflicting types for 'device_status_t'; have 'struct <anonymous>'
+  497 | } device_status_t;
+      |   ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:36:3: note: previous declaration of 'device_status_t' with type 'device_status_t'
+   36 | } device_status_t;
+      |   ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:500:24: error: conflicting types for 's_device_status'; have 'device_status_t'
+  500 | static device_status_t s_device_status = {
+      |                        ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:39:24: note: previous definition of 's_device_status' with type 'device_status_t'
+   39 | static device_status_t s_device_status = {
+      |                        ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:508:13: error: redefinition of 'pwm_init'
+  508 | static void pwm_init(void)
+      |             ^~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:47:13: note: previous definition of 'pwm_init' with type 'void(void)'
+   47 | static void pwm_init(void)
+      |             ^~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:540:18: error: redefinition of 'send_json_error'
+  540 | static esp_err_t send_json_error(httpd_req_t *req, int http_code, const char *msg)
+      |                  ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:79:18: note: previous definition of 'send_json_error' with type 'esp_err_t(httpd_req_t *, int,  const char *)' {aka 'int(struct httpd_req *, int,  const char *)'}
+   79 | static esp_err_t send_json_error(httpd_req_t *req, int http_code, const char *msg)
+      |                  ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:554:18: error: redefinition of 'get_status_handler'
+  554 | static esp_err_t get_status_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:93:18: note: previous definition of 'get_status_handler' with type 'esp_err_t(httpd_req_t *)' {aka 'int(struct httpd_req *)'}
+   93 | static esp_err_t get_status_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:572:19: error: redefinition of 'index_html'
+  572 | static const char index_html[] =
+      |                   ^~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:111:19: note: previous definition of 'index_html' with type 'const char[1363]'
+  111 | static const char index_html[] =
+      |                   ^~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:605:18: error: redefinition of 'index_get_handler'
+  605 | static esp_err_t index_get_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:144:18: note: previous definition of 'index_get_handler' with type 'esp_err_t(httpd_req_t *)' {aka 'int(struct httpd_req *)'}
+  144 | static esp_err_t index_get_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:614:18: error: redefinition of 'control_handler'
+  614 | static esp_err_t control_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:153:18: note: previous definition of 'control_handler' with type 'esp_err_t(httpd_req_t *)' {aka 'int(struct httpd_req *)'}
+  153 | static esp_err_t control_handler(httpd_req_t *req)
+      |                  ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c: In function 'control_handler':
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:667:46: warning: variable 'did_pulse' set but not used [-Wunused-but-set-variable]
+  667 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |                                              ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:667:29: warning: variable 'did_pwm' set but not used [-Wunused-but-set-variable]
+  667 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |                             ^~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:667:10: warning: variable 'did_angle' set but not used [-Wunused-but-set-variable]
+  667 |     bool did_angle = false, did_pwm = false, did_pulse = false;
+      |          ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c: At top level:
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:809:26: error: redefinition of 'get_status'
+  809 | static const httpd_uri_t get_status = {
+      |                          ^~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:348:26: note: previous definition of 'get_status' with type 'httpd_uri_t' {aka 'const struct httpd_uri'}
+  348 | static const httpd_uri_t get_status = {
+      |                          ^~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:815:26: error: redefinition of 'control'
+  815 | static const httpd_uri_t control = {
+      |                          ^~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:354:26: note: previous definition of 'control' with type 'httpd_uri_t' {aka 'const struct httpd_uri'}
+  354 | static const httpd_uri_t control = {
+      |                          ^~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:821:26: error: redefinition of 'index_uri'
+  821 | static const httpd_uri_t index_uri = {
+      |                          ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:360:26: note: previous definition of 'index_uri' with type 'httpd_uri_t' {aka 'const struct httpd_uri'}
+  360 | static const httpd_uri_t index_uri = {
+      |                          ^~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:828:23: error: redefinition of 'start_webserver'
+  828 | static httpd_handle_t start_webserver(void)
+      |                       ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:367:23: note: previous definition of 'start_webserver' with type 'void *(void)'
+  367 | static httpd_handle_t start_webserver(void)
+      |                       ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:843:13: error: redefinition of 'disconnect_handler'
+  843 | static void disconnect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:382:13: note: previous definition of 'disconnect_handler' with type 'void(void *, const char *, int32_t,  void *)' {aka 'void(void *, const char *, long int,  void *)'}
+  382 | static void disconnect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:854:13: error: redefinition of 'connect_handler'
+  854 | static void connect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:393:13: note: previous definition of 'connect_handler' with type 'void(void *, const char *, int32_t,  void *)' {aka 'void(void *, const char *, long int,  void *)'}
+  393 | static void connect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:863:6: error: redefinition of 'app_main'
+  863 | void app_main(void)
+      |      ^~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:402:6: note: previous definition of 'app_main' with type 'void(void)'
+  402 | void app_main(void)
+      |      ^~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:854:13: warning: 'connect_handler' defined but not used [-Wunused-function]
+  854 | static void connect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:843:13: warning: 'disconnect_handler' defined but not used [-Wunused-function]
+  843 | static void disconnect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:393:13: warning: 'connect_handler' defined but not used [-Wunused-function]
+  393 | static void connect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:382:13: warning: 'disconnect_handler' defined but not used [-Wunused-function]
+  382 | static void disconnect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~~~~
+ninja: build stopped: subcommand failed.

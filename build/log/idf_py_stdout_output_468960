@@ -1,0 +1,63 @@
+(��Ʌ�sync on GPIO4 configured[0m
+[0;32mI (444) rest_server: PWM init gpio12 gpio14 freq 50Hz period 20.00ms[0m
+[0;32mI (484) esp_eth.netif.netif_glue: 94:54:c5:aa:4d:53[0m
+[0;32mI (484) esp_eth.netif.netif_glue: ethernet attached to netif[0m
+[0;32mI (3584) ethernet_connect: Waiting for IP(s).[0m
+[0;32mI (3584) ethernet_connect: Ethernet Link Up[0m
+[0;32mI (5444) ethernet_connect: Got IPv6 event: Interface "example_netif_eth" address: fe80:0000:0000:0000:9654:c5ff:feaa:4d53, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (5584) esp_netif_handlers: example_netif_eth ip: 192.168.3.21, mask: 255.255.255.0, gw: 192.168.3.1[0m
+[0;32mI (5584) ethernet_connect: Got IPv4 event: Interface "example_netif_eth" address: 192.168.3.21[0m
+[0;32mI (5584) example_common: Connected to example_netif_eth[0m
+[0;32mI (5594) example_common: - IPv4 address: 192.168.3.21,[0m
+[0;32mI (5604) example_common: - IPv6 address: fe80:0000:0000:0000:9654:c5ff:feaa:4d53, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (5614) rest_server: HTTP server started[0m
+[0;32mI (5614) main_task: Returned from app_main()[0m
+[0;33mW (18554) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (18554) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (42874) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (42884) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (64914) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (64924) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (65904) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (65914) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (66844) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (66864) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (67274) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (67284) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (67614) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (67634) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (67814) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (67824) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (68214) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (68224) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (68424) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (68434) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (68624) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (68634) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (68824) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (68834) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (69014) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (69024) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (69194) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (69204) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (69374) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (69384) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (69614) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (69624) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (69854) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (69864) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (70694) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (70714) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (244744) rest_server: angle=20,power=20%,time_ms=10[0m
+[0;32mI (244754) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (265254) rest_server: angle=20,power=20%,time_ms=5000[0m
+[0;32mI (270254) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (367834) rest_server: angle=20,power=20%,time_ms=5000[0m
+[0;32mI (372834) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;33mW (5099464) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (5099464) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (11907894) rest_server: angle=20,power=30%,time_ms=2000[0m
+[0;32mI (11909894) rest_server: angle=20,power=0%,time_ms=0[0m
+[0;32mI (12323384) rest_server: angle=20,power=30%,time_ms=2000[0m
+[0;32mI (12324344) rest_server: angle=20,power=30%,time_ms=2000[0m
+[0;32mI (12326344) rest_server: angle=20,power=0%,time_ms=0[0m

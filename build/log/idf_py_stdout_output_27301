@@ -1,0 +1,39 @@
+[0;32mI (1963) ethernet_connect: Waiting for IP(s).[0m
+[0;32mI (1963) ethernet_connect: Ethernet Link Up[0m
+[0;32mI (2963) esp_netif_handlers: example_netif_eth ip: 192.168.1.157, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2963) ethernet_connect: Got IPv4 event: Interface "example_netif_eth" address: 192.168.1.157[0m
+[0;32mI (3423) ethernet_connect: Got IPv6 event: Interface "example_netif_eth" address: fe80:0000:0000:0000:9654:c5ff:feaa:4d53, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (3423) example_common: Connected to example_netif_eth[0m
+[0;32mI (3433) example_common: - IPv4 address: 192.168.1.157,[0m
+[0;32mI (3433) example_common: - IPv6 address: fe80:0000:0000:0000:9654:c5ff:feaa:4d53, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (3453) rest_server: HTTP server started[0m
+[0;32mI (3453) main_task: Returned from app_main()[0m
+[0;32mI (17213) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (24993) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (24993) rest_server: Applied pulse_ms=1.00ms -> duty=51[0m
+[0;32mI (35353) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (35353) rest_server: Applied pwm=1 -> pulse=0.02ms[0m
+[0;32mI (43323) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (43323) rest_server: Applied pwm=1 -> pulse=0.02ms[0m
+[0;32mI (45103) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (45103) rest_server: Applied pwm=1 -> pulse=0.02ms[0m
+[0;32mI (74403) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (74413) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (87283) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (87283) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (89083) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (89083) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (91823) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (91823) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (92383) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (92393) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (92713) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (92713) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (92993) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (92993) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (93263) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (93273) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (93573) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (93573) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m
+[0;32mI (94273) rest_server: Applied angle=90 -> duty=77 pulse=1.51ms[0m
+[0;32mI (94283) rest_server: Applied pwm=1023 -> pulse=20.00ms[0m

@@ -1,0 +1,72 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd "/home/spike/esp/eth_pwm_control _active/build/bootloader/esp-idf/esptool_py" && /home/spike/.espressif/python_env/idf5.2_py3.12_env/bin/python /home/spike/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/spike/esp/eth_pwm_control\ _active/build/bootloader/bootloader.bin
+Bootloader binary size 0x6850 bytes. 0x7b0 bytes (7%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/esp_rest_main.c.obj
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:346:13: warning: 'connect_handler' defined but not used [-Wunused-function]
+  346 | static void connect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~
+/home/spike/esp/eth_pwm_control _active/main/esp_rest_main.c:335:13: warning: 'disconnect_handler' defined but not used [-Wunused-function]
+  335 | static void disconnect_handler(void* arg, esp_event_base_t event_base,
+      |             ^~~~~~~~~~~~~~~~~~
+[5/10] Linking C static library esp-idf/main/libmain.a
+[6/10] Generating ld/sections.ld
+[7/10] Linking CXX executable restful_server.elf
+[8/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/spike/esp/eth_pwm_control _active/build/restful_server.bin
+[9/10] cd "/home/spike/esp/eth_pwm_control _active/build/esp-idf/esptool_py" && /home/spike/.espressif/python_env/idf5.2_py3.12_env/bin/python /home/spike/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/spike/esp/eth_pwm_control\ _active/build/partition_table/partition-table.bin /home/spike/esp/eth_pwm_control\ _active/build/restful_server.bin
+restful_server.bin binary size 0x6fff0 bytes. Smallest app partition is 0x100000 bytes. 0x90010 bytes (56%) free.
+[9/10] cd /home/spike/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/spike/esp/esp-idf -D "SERIAL_TOOL=/home/spike/.espressif/python_env/idf5.2_py3.12_env/bin/python;;/home/spike/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D "WORKING_DIRECTORY=/home/spike/esp/eth_pwm_control _active/build" -P /home/spike/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 bootloader/bootloader.bin 0x10000 restful_server.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port /dev/ttyUSB0
+Connecting....
+Chip is ESP32-D0WDQ6 (revision v1.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 94:54:c5:aa:4d:50
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x0007ffff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26704 bytes to 16350...
+Writing at 0x00001000... (100 %)
+Wrote 26704 bytes (16350 compressed) at 0x00001000 in 0.9 seconds (effective 242.1 kbit/s)...
+Hash of data verified.
+Compressed 458736 bytes to 250068...
+Writing at 0x00010000... (6 %)
+Writing at 0x0001e641... (12 %)
+Writing at 0x0002ba6d... (18 %)
+Writing at 0x000318ed... (25 %)
+Writing at 0x000373b4... (31 %)
+Writing at 0x0003cf03... (37 %)
+Writing at 0x00042b12... (43 %)
+Writing at 0x00048bdb... (50 %)
+Writing at 0x0004e417... (56 %)
+Writing at 0x00053fd0... (62 %)
+Writing at 0x00059d3a... (68 %)
+Writing at 0x000602b6... (75 %)
+Writing at 0x00065f06... (81 %)
+Writing at 0x00070776... (87 %)
+Writing at 0x00078035... (93 %)
+Writing at 0x0007e44d... (100 %)
+Wrote 458736 bytes (250068 compressed) at 0x00010000 in 6.1 seconds (effective 604.2 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 116...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (116 compressed) at 0x00008000 in 0.1 seconds (effective 322.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
